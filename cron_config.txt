@@ -1,0 +1,23 @@
+# JFM Scraper Cron Job Configuration
+# Copy and paste this into PythonAnywhere Scheduled Tasks
+
+# Daily execution at 9 AM UTC (12 PM EAT)
+# Command: cd /home/yourusername/your-app-directory && python football_matches.py
+# Time: 0 9 * * *
+
+# Alternative: Run every hour during match times (adjust as needed)
+# Command: cd /home/yourusername/your-app-directory && python football_matches.py
+# Time: 0 8-22 * * *
+
+# Manual test command (run in Bash console):
+# cd /home/yourusername/your-app-directory && python football_matches.py
+
+# Environment variables needed:
+# FOOTBALL_DATA_KEY - Your football-data.org API key
+# SMTP_SERVER - SMTP server (e.g., smtp.gmail.com)
+# SMTP_PORT - SMTP port (e.g., 587)
+# SENDER_EMAIL - Your email address
+# SENDER_PASSWORD - Your app password
+# RECIPIENT_EMAIL - Email to receive alerts
+
+# Log file location: /home/yourusername/your-app-directory/football_scraper.log
